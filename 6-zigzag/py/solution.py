@@ -22,8 +22,7 @@ class Solution:
             x += x_dir
             y += y_dir
 
-        result = s
-        
+        result = bytearray(s)
         result_index = 0
         for row in grid:
             for s_index in row:
@@ -31,4 +30,4 @@ class Solution:
                     continue
                 result[result_index] = s[s_index]
 
-        return result
+        return str(result)
